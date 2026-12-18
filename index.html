@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+<meta name="robots" content="noindex">
+<title>Nuritsu's Games – nicht verfügbar</title>
+<style>
+:root{--bg:#000;--fg:#f3f3f5;--mut:#9b9ba4;--acc:#ffb020;--line:#303036}
+@media (prefers-color-scheme:light){:root{--bg:#f4f4f6;--fg:#111114;--mut:#63636d;--acc:#e08a00;--line:#d0d0d7}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;padding:16px;overflow:hidden}
+main{text-align:center;max-width:460px;position:relative;z-index:1}
+.gears{position:relative;width:150px;height:110px;margin:0 auto 28px}
+.gears svg{position:absolute;fill:none;stroke:var(--acc);stroke-width:2.2;stroke-linejoin:round}
+.g1{width:84px;height:84px;left:10px;top:20px;animation:spin 6s linear infinite}
+.g2{width:58px;height:58px;left:82px;top:4px;animation:spin 4.1s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{font-size:clamp(24px,6vw,32px);margin:0 0 10px;letter-spacing:.2px}
+p{margin:0;color:var(--mut);line-height:1.55;font-size:16px}
+.dots{display:inline-flex;gap:6px;margin-top:26px}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--acc);animation:bounce 1.2s ease-in-out infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes bounce{0%,60%,100%{transform:translateY(0);opacity:.35}30%{transform:translateY(-9px);opacity:1}}
+.orb{position:fixed;border-radius:50%;background:var(--acc);opacity:.07;filter:blur(40px);animation:float 14s ease-in-out infinite}
+.o1{width:280px;height:280px;left:-60px;top:-50px}
+.o2{width:340px;height:340px;right:-90px;bottom:-80px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(40px,30px) scale(1.1)}}
+.fade{animation:in .9s ease both}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div>
+<main class="fade">
+  <div class="gears" aria-hidden="true">
+    <svg class="g1" viewBox="0 0 24 24"><path d="M12 2l1.6 2.6 3-.6.9 2.9 2.9.9-.6 3L22 12l-2.6 1.6.6 3-2.9.9-.9 2.9-3-.6L12 22l-1.6-2.6-3 .6-.9-2.9-2.9-.9.6-3L2 12l2.6-1.6-.6-3 2.9-.9.9-2.9 3 .6z"/><circle cx="12" cy="12" r="3.4"/></svg>
+    <svg class="g2" viewBox="0 0 24 24"><path d="M12 2l1.6 2.6 3-.6.9 2.9 2.9.9-.6 3L22 12l-2.6 1.6.6 3-2.9.9-.9 2.9-3-.6L12 22l-1.6-2.6-3 .6-.9-2.9-2.9-.9.6-3L2 12l2.6-1.6-.6-3 2.9-.9.9-2.9 3 .6z"/><circle cx="12" cy="12" r="3.4"/></svg>
+  </div>
+  <h1>Die Website ist aktuell nicht verfügbar</h1>
+  <p>Wir arbeiten gerade im Hintergrund an Nuritsu's Games. Bitte versuche es später noch einmal.</p>
+  <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+</main>
+</body>
+</html>
